@@ -1,8 +1,8 @@
 # 📝 To-Do List Application
 
-Arkadaşlarımla birlikte HTML, CSS ve JavaScript kullanarak geliştirdiğimiz dinamik ve kullanıcı dostu bir yapılacaklar listesi uygulaması.
+A dynamic and user-friendly to-do list application developed with HTML, CSS, and JavaScript alongside my friends.
 
-## 🚀 Özellikler
-- Görev ekleme, silme ve tamamlandı olarak işaretleme
-- Temiz ve sade kullanıcı arayüzü (UI)
-- Vanilla JavaScript mantığı
+## 🚀 Features
+- Add, delete, and mark tasks as completed
+- Clean and simple User Interface (UI)
+- Built with Vanilla JavaScript logic
